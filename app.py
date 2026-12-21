@@ -1471,13 +1471,13 @@ def make_post_html(post, include_admin_nav=False):
         reading_time_html = f'<span class="reading-time" style="margin-left: 15px; color: #999;"><span class="reading-time-icon">⏱</span> {post["reading_time"]}</span>'
 
     
-    # Generera tagg-HTML (uppdatera sökväg för tags från ../tags/ till ../../tags/)
+    # Generera tagg-HTML 
     tags_html = ""
     if post.get("tags") and 'poesi' not in [t.lower() for t in post["tags"]]:
         tag_links = []
         for tag in post["tags"]:
             tag_slug = tag.replace(" ", "-").lower()
-            tag_links.append(f'<a href="../../tags/{tag_slug}/" style="text-decoration: none;"><span class="tag">{html.escape(tag)}</span></a>')
+            tag_links.append(f'<a href="../../../tags/{tag_slug}/" style="text-decoration: none;"><span class="tag">{html.escape(tag)}</span></a>')
         tags_html = " ".join(tag_links)
     
     return f"""<!doctype html>
