@@ -1955,10 +1955,10 @@ def make_om_html():
                <p>E-post: <a href="mailto:kontakt@myjak.net">kontakt@myjak.net</a></p>
 
  <h2>Om My</h2>
-<p>Jag som roddar med den här sidan är 45 år gammal, poet och hemmastad i Uppsala. Jag är lika upplyst som Siddharta och verkar också ha gått och blivit ett orakel, men verkar mest sia om hur jävla viktig jag tror att jag själv är. Jag tycker väldigt mycket om mig själv.
+<p>Jag som roddar med den här sidan är 46 år gammal, poet och hemmastad i Uppsala. Jag är lika upplyst som Siddharta och verkar också ha gått och blivit ett orakel, men verkar mest sia om hur jävla viktig jag tror att jag själv är. Jag tycker väldigt mycket om mig själv.
 </p>
 <h2>Sociala medier</h2>
-<p>Jag finns på min egen domän myjak.net och har mitt forum på <a href="https://myjak.flarum.cloud/">Flarum</a>. Utöver det har jag kanalen <a href="https://www.youtube.com/@LovingFreaks">LovingFreaks</a> på YouTube. Ser du mig på någon annan social plattform så är det inte mitt konto. <b>Jag har alltså inget konto på TikTok, Facebook, Instagram eller X, osv.</b> och kommer aldrig att ha det.
+<p>Jag finns på min egen domän myjak.net och har mitt forum på <a href="https://myjak.flarum.cloud/">Flarum</a>. Utöver det har jag kanalen <a href="https://www.youtube.com/@LovingFreaks">My Jakobsson</a> på YouTube. Ser du mig på någon annan social plattform så är det inte mitt konto. <b>Jag har alltså inget konto på TikTok, Facebook, Instagram eller X, osv.</b> och kommer aldrig att ha det.
 </p>
                 <h2>Om webbplatsen</h2>
                 <p>Webbplatsen är byggd i samarbete med Claude Haiku 4.5 AI. Claude står också för AI-sammanfattningarna, som jag kurerar innan de används. Tecknade bilden överst i mikrobloggen samt forumavataren är genererade av GPT 5.4 AI. Jag ser fram emot att en dag ha en inkomst och kunna betala en människa för att hjälpa mig med bilder och grafik, men för stunden så är det vad det är.</p><p>Allt övrigt innehåll i form av text och bild kommer ifrån My, om inte annat tydligt anges. <b>Copyright råder</b>, men det förstår ni. Ni är vuxna människor!
